@@ -1,0 +1,36 @@
+# .NET build artifacts
+bin/
+obj/
+
+# Published output
+publish/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.suo
+*.sln.docstates
+*.user
+*.userprefs
+
+# NuGet
+packages/
+*.nupkg
+
+# Coverage / temp
+coverage/
+*.coverage
+*.coveragexml
+*.log
+*.tmp
+
+# dotnet tooling
+*.DotSettings
